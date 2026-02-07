@@ -1,0 +1,10 @@
+# Credentials
+config.php
+debug.txt
+
+# Data
+data.json
+
+# System
+.DS_Store
+Thumbs.db
